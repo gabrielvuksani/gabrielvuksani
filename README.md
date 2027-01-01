@@ -7,4 +7,7 @@ I make stuff for phones, desktops and browsers. For work, and realistically the 
 - [Loupe](https://github.com/gabrielvuksani/loupe) finds design and accessibility faults on a web page, then checks that each fix worked.
 - [MyRoommate](https://github.com/gabrielvuksani/MyRoommate) is chores, bills and a calendar for people who share a home.
 
-I also contribute to [T3 Code](https://github.com/pingdotgg/t3code) every now and then. If you're here, you should check it out.
+I also contribute to these every now and then. If you're here, you should check them out.
+
+- [T3 Code](https://github.com/pingdotgg/t3code) runs your coding agents in one app. Start something at your desk, then approve the next step from your phone.
+- [Odysseus](https://github.com/odysseus-dev/odysseus) is an AI workspace on your own machine: chat, agents, email, notes and a calendar, with local or API models.
